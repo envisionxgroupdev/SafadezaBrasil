@@ -1,3 +1,13 @@
+# =====================================================================
+#  REGRAS OPCIONAIS DO SAFADEZA BRASIL
+# =====================================================================
+#  O site funciona SEM este arquivo.
+#  NÃO renomeie para .htaccess e NÃO envie por cima do .htaccess da hospedagem:
+#  é nele que a hospedagem liga o PHP. Se ele for substituído, o navegador
+#  passa a BAIXAR os arquivos .php em vez de abrir as páginas.
+#  Se quiser estas regras, COPIE o conteúdo abaixo e COLE NO FINAL do
+#  .htaccess que já existe na hospedagem.
+# =====================================================================
 # ---- Safadeza Brasil ----
 <IfModule mod_autoindex.c>
   Options -Indexes

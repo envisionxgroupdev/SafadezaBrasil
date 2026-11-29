@@ -58,3 +58,10 @@ Em Apache, mude `PRETTY_URLS` para `true` no `config.php` → `/video/12/titulo-
 
 ## Segurança do conteúdo
 Todo vídeo tem botão "Denunciar". Denúncias de possível menor ou sem consentimento tiram o vídeo do ar na hora até você revisar em Admin > Denúncias.
+
+## ⚠ O navegador baixa os arquivos .php em vez de abrir?
+O site **não tem `.htaccess` na pasta principal de propósito**: nesse arquivo a hospedagem guarda a linha que liga o PHP,
+e se ele for substituído as páginas viram download.
+1. No painel da hospedagem, escolha de novo a versão do PHP (cPanel: **MultiPHP Manager** → PHP 8.1+ → Aplicar). Isso recria a linha.
+2. No Cloudflare: **Caching → Configuration → Purge Everything** e **Browser Cache TTL → Respect Existing Headers**.
+3. No navegador: apague os dados do site (ou teste numa aba anônima).
